@@ -1,5 +1,5 @@
 
-const CORRECT_PIN = "012";
+const CORRECT_PIN = "122";
 
 let enteredPIN = "";
 let currentScreen = "lock-screen";
